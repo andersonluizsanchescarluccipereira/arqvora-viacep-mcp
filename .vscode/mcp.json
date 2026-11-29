@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "arqvora-viacep-local": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["${workspaceFolder}/src/index.js"]
+    }
+  }
+}
